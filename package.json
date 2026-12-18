@@ -1,0 +1,15 @@
+{
+  "name": "github-copilot-cloud-dotfiles-sync-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Qiita 記事「Copilot のクラウドセッションに、自分の skills / custom agents を持ち込む」の検証用リポジトリ（中身はすべてダミー）",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node api/server.js",
+    "worker": "node worker/reminder.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Task Board</h1>
+    <form id="new-task">
+      <input id="title" placeholder="やること" required>
+      <input id="due" type="datetime-local">
+      <button type="submit">追加</button>
+    </form>
+    <ul id="tasks"></ul>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
